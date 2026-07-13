@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For Ashlyn</title><style>
+body{margin:0;background:#0f0f12;color:#f5efe6;font-family:Georgia,serif;display:flex;align-items:center;justify-content:center;min-height:100vh;overflow:hidden}
+#c{max-width:700px;padding:30px;background:rgba(255,255,255,.05);border-radius:20px;text-align:center}
+button{padding:12px 24px;border:none;border-radius:30px;background:#f5efe6;color:#111}
+.heart{position:fixed;bottom:-20px;font-size:20px;animation:f 8s linear infinite}
+@keyframes f{to{transform:translateY(-120vh);opacity:0}}
+</style></head><body><div id=c><h1>For Ashlyn 🤍</h1><p id=t>Tap the button.</p><button onclick="o()">Open my heart</button></div><script>
+const msg=`Hi, sayang.
+
+If there's one thing I'm always sure of, it's choosing you.
+
+Terima kasih sudah hadir dan membuat hari-hariku terasa lebih hangat. Sejak tanggal 17, aku belajar bahwa rumah ternyata bisa berupa seseorang—dan rumah itu adalah kamu.
+
+Aku mungkin tidak selalu pandai merangkai kata, tapi aku akan terus berusaha menjadi seseorang yang membuatmu merasa aman, dicintai, dan dipilih setiap hari.
+
+I love you, Ashlyn.
+
+— Rakandra ❤️`;
+function o(){let i=0;document.querySelector('button').remove();t.textContent='';let s=setInterval(()=>{t.textContent+=msg[i++]||'';if(i>msg.length)clearInterval(s)},30);}
+setInterval(()=>{let h=document.createElement('div');h.className='heart';h.textContent='❤';h.style.left=Math.random()*100+'vw';h.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),9000)},500);
+</script></body></html>
